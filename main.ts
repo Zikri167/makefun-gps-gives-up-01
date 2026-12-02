@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const line =
-  "In 200 feet, turn left. I have been lying since the fireworks stand.";
+const entryLine =
+  "Turn left in 200 feet. I've gaslit you since the taxidermy squirrel. And you nodded.";
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", line + "\n", "utf8");
+writeFileSync("/output/entry.txt", entryLine + "\n");
